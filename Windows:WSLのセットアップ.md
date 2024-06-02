@@ -15,7 +15,9 @@ WSLが起動しなかった場合は、利用しているWindowsのバージョ�
   * 表示された「PowerShell」のうち何もついてないもの（x86やISEなどがついてないもの）をクリックする（管理者モードを選ぶ必要は有りません）
   * PowerShellに「wsl」を入力してください。
   * WSLの起動に成功した場合、PowerShellの表示が下記のようになります
-    * tksakaki@TestWindows-o:/mnt/Users/tksakaki
+    ```
+    tksakaki@TestWindows-o:/mnt/Users/tksakaki
+    ```
     * ※tksakakiには自分がLinuxに設定したユーザ名が入ります。TestWindows-oには自分のPC名が入ります
 
   * WSLの起動に失敗した場合、下記のようなエラーが表示されます。この場合は、WSLをセットアップする必要があります。
