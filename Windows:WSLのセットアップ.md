@@ -8,6 +8,7 @@ WSLが起動しなかった場合は、利用しているWindowsのバージョ�
 * [[Windows:WSLセットアップ_Windows11/最近のWindows10]]
 * [[Windows:WSLセットアップ_古いWindows10]]
 
+またWSLの基本的な操作方法として、[[Windows:WSLでのコピペに関する注意]]は目を通しておいてください。
 
 # WSLのインストール確認
 * PowerShellを通常モードで起動してください
