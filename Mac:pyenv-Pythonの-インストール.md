@@ -10,20 +10,21 @@ echo $SHELL
 ```
 * 出力に従って下記のように下記のコマンドを出力する
   * /usr/local/bin/zsh、/bin/zshの場合
-  ```
-  echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
-  echo 'command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
-  echo 'eval "$(pyenv init -)"' >> ~/.zshrc
+   ```
+   echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
+   echo 'command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
+   echo 'eval "$(pyenv init -)"' >> ~/.zshrc
 
-  source ~/.zshrc
-  ```
+   source ~/.zshrc
+   ```
   * /usr/local/bin/bash、/bin/bashの場合
-  ```
-  echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bash_profile
-  echo 'command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
-  echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
-  source ~/.bash_profile
-  ```
+   ```
+   echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bash_profile
+   echo 'command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
+   echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
+
+   source ~/.bash_profile
+   ```
 
 ## STEP 2: Pythonのインストール
 * ターミナルを起動して下記のコマンドを実行する
