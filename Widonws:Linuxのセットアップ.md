@@ -14,6 +14,9 @@ PowerShellを通常モードで起動してください
 
 * 表示が「root@PC名」になる場合の対処方法 => [WSLがrootで起動してしまう現象](https://zenn.dev/ohno/articles/48ed2935c5094f)
 
+https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/4e214c9f-e5eb-4157-bc35-99a46c38c740
+
+
 
 ## 2. Linuxのセットアップ その１
 * WSLが起動していない場合は、PowerShellでWSLを起動してください。
@@ -33,6 +36,9 @@ PowerShellを通常モードで起動してください
   tksakaki@TestWindows-o:/mnt/Users/tksakaki
   ```
   * ※tksakakiには自分がLinuxに設定したユーザ名が入ります。TestWindows-oには自分のPC名が入ります
+
+
+https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/9f45197f-448f-456a-b6a0-f22ba73f0f14
 
 
 ## 3. Linuxのセットアップ その２
@@ -58,6 +64,10 @@ PowerShellを通常モードで起動してください
   * ※tksakakiには自分がLinuxに設定したユーザ名が入ります。TestWindows-oには自分のPC名が入ります
 
 
+https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/3967b46d-0f41-47f1-86ac-435565bb6771
+
+
+
 ## 4. Linuxのセットアップ その3
 * WSLが起動していない場合は、PowerShellでWSLを起動してください。
 * WSLに下記のコマンドを入力してください
@@ -78,3 +88,6 @@ PowerShellを通常モードで起動してください
   tksakaki@TestWindows-o:/mnt/Users/tksakaki
   ```
   * ※tksakakiには自分がLinuxに設定したユーザ名が入ります。TestWindows-oには自分のPC名が入ります
+
+https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/33ef1afa-e4b2-4752-bc34-8f638fa5d14d
+
