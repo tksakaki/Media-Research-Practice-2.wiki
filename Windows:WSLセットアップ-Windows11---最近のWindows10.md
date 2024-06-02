@@ -38,4 +38,4 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/b46e9870-26
 
 ## 5. 完了
 * 下図のようなメッセージが表示されたら成功です。おつかれさまでした。
-https://lh6.googleusercontent.com/hz3sp43CDs81CCrVeXF5tGdRGikQDNoNq625VsgjPioa2uItrYMJYK2xZbSyGj94M-NYFx-eBuIg3te8E8_s0WuqhK3EKLu1mjgf--uzH6ZGlZUrWd1AN5ZQkGdxD-JTQA=w1280
+![image](https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/6b07ae0c-9262-4834-9351-23faf119e85e)
