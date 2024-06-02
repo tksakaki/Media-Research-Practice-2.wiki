@@ -16,12 +16,18 @@ WSLが起動しなかった場合は、利用しているWindowsのバージョ�
   * PowerShellに「wsl」を入力してください。
   * WSLの起動に成功した場合、PowerShellの表示が下記のようになります
     ```
-    tksakaki@TestWindows-o:/mnt/Users/tksakaki
+    [tksakaki]@[TestWindows-o]:/mnt/Users/tksakaki
     ```
-    * ※tksakakiには自分がLinuxに設定したユーザ名が入ります。TestWindows-oには自分のPC名が入ります
+    * ※[tksakaki]には自分がLinuxに設定したユーザ名が入ります。[TestWindows-o]には自分のPC名が入ります
 
   * WSLの起動に失敗した場合、下記のようなエラーが表示されます。この場合は、WSLをセットアップする必要があります。
      ```
       wsl : The term 'wsl' is not recognized as the name of a cmdlet, function, script file, or operable program.  
      Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
      ```
+* 手順動画
+
+https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/244f070f-a411-4da3-ab09-b19b3dc32f9d
+
+
+
