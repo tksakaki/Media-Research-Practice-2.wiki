@@ -20,5 +20,6 @@ WSLが起動しなかった場合は、利用しているWindowsのバージョ�
 
   * WSLの起動に失敗した場合、下記のようなエラーが表示されます。この場合は、WSLをセットアップする必要があります。
      ```
-      wsl : The term 'wsl' is not recognized as the name of a cmdlet, function, script file, or operable program.  Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
-      ```
+      wsl : The term 'wsl' is not recognized as the name of a cmdlet, function, script file, or operable program.  
+     Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+     ```
