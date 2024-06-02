@@ -5,8 +5,8 @@ Windows上にLinuxを動かすためのツールです。
 まず、このページにある「WSLのインストール確認」を実行してみてください。WSLが起動すれば、この手順は不要です。[[Widonws:Linuxのセットアップ]]に進んでください。
 
 WSLが起動しなかった場合は、利用しているWindowsのバージョンに対応したページに進んでください。まずは、「Windows11 / 最近のWindows10」の手順の方が簡単なので、まずはこちらを試してみて、だめだった場合に「古いWindows10を試してみてください
-* [[Windows11 / 最近のWindows10]]
-* [[古いWindows10]]
+* [[Windows:WSLセットアップ_Windows11/最近のWindows10]]
+* [[Windows:WSLセットアップ_古いWindows10]]
 
 
 # WSLのインストール確認
