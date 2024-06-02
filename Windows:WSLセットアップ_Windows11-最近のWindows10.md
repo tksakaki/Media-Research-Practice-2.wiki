@@ -1,4 +1,4 @@
-# Windows11 / Windows10（2020年以降にPCを購入した人/Windowsをアップデートした人）
+# Windows11 / Windows10（2020年以降にPCを購入した人/Windowsをアップデートした人）向けのWSLセットアップ手順です
 
 ## 1. PowerShellの起動
 * PowerShellを管理者モードで起動してください
