@@ -9,7 +9,8 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/17f26683-86
 ## STEP 1: XCodeのインストール
 * ターミナルを起動して下記のコマンドを実行する
   * xcode-select --install
-* ターミナルでそのままインストールが進んだ場合は、そのままでOKです。下記のダイアログが表示された場合は、「インストール」をクリックしてください
+* ターミナルでそのままインストールが進んだ場合は、そのままでOKです。下記のダイアログが表示された場合は、「インストール」をクリックしてください.
+
 ![image](https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/27002b9b-2bd3-4e45-944f-e281dd1ea951)
 
 https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/87623381-2a31-4492-a6f4-11cf7bde663a
