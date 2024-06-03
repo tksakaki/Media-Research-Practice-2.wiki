@@ -2,6 +2,7 @@
 ## ターミナルの起動方法
 * 「アプリケーション」−「ユーティリティ」ー「ターミナル」を選択
 
+https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/f9b76459-3359-460b-880f-c1224fa77fc8
 
 
 ## STEP 1: XCodeのインストール
