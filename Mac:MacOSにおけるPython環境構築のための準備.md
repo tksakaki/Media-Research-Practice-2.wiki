@@ -17,8 +17,8 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/87623381-2a
 
 ## STEP 2: Homebrewのインストール
 * ターミナルを起動して下記のコマンドを実行する
-  * /bin/bash -c "$(curl -fsSL[ https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh] 
-  * 参考：(https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh))"
+  *  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+  * 参考：https://brew.sh/ja/
 * 正常インストールの核に確認方法：下記を実行すると「Homebrew X.X.X」が表示される
   * brew -v
 
