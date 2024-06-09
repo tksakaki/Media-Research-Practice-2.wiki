@@ -22,7 +22,7 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/89d36f7d-72
   * Python
   * Jupyter Keymap
   * Jupyter Notebook Renderers
-  * VSCode Great Icons
+  * VSCode Icons
   * Whitespace+
 
 https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/27d596bd-b3fb-4d90-92c2-c2602d54324c
