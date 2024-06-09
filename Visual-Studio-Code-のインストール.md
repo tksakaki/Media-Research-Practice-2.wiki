@@ -17,6 +17,7 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/89d36f7d-72
 
 ## STEP 2: 機能拡張のインストール
 * 下記の機能拡張をインストールする
+  * (Windowsの場合）WSL
   * Remote Development
   * Python
   * Jupyter Keymap
