@@ -46,6 +46,11 @@ pyenv versions
 ```
 pyenv local 3.9.10
 ```
+* WSLで下記のコマンドを実行する
+```
+pip install jupyterlab
+```
+
 * WSLで下記のコマンドを実行して、表示された内容のうち「http://127.0.0.1~~」をコピーする
 ```
 jupyter-lab --no-browser
