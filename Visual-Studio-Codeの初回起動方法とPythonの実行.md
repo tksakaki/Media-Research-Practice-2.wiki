@@ -9,7 +9,7 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/30bfddf7-55
 ## 2. Visual Studio Codeを起動して、Pythonを実行する
 * Visual Studio Codeを起動する
 * 先ほど作成したフォルダをVS Codeで開く
-  * 画面の左上に開いたフォルダ名（動画では、「rプログラミング」が表示される
+  * 画面の左上に開いたフォルダ名（動画では、「プログラミング」が表示される
 * test.pyを作成・編集する
   * 画面の左上のフォルダ名にマウスオーバーすると、ファイル作成ボタンが表示される 
   * ファイル作成ボタンをクリックして、「test.py」を入力してエンターすると、VS Codeウィンドウの中心に、test.pyが開かれるので、そこにPythonプログラムを入力する
