@@ -31,12 +31,13 @@
   * VS Codeウィンドウの左下の青い部分をクリックした後、画面の上部で「WSLに接続する」をクリックする
     * 左下の青い部分に「WSL: Ubuntu」を表示されていれば不要
 <img width="358" alt="image" src="https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/e35bc309-7808-451c-b33e-6153b74c35da">
+
 * 機能拡張の連携
   * VS Codeのウィンドウの左端の機能拡張をクリックする
-    *  <img width="60" alt="image" src="https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/a916c172-732a-4280-a5c1-25141bfce07a">
+<img width="60" alt="image" src="https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/a916c172-732a-4280-a5c1-25141bfce07a">
   * VS Codeウインドウの左に、「LOCAL」と「WSL:Ubuntu」にインストールされている機能拡張が表示されるので、それらが同じものになっていることを確認する
   * 「WSL:Ubuntu」側の機能拡張が少ない場合、「雲」アイコンをクリックすると、、「LOCAL」と「WSL:Ubuntu」が連携される
-    * <img width="242" alt="image" src="https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/e83d4669-2c78-4aee-a9da-5c9db1f73cb6">
+<img width="242" alt="image" src="https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/e83d4669-2c78-4aee-a9da-5c9db1f73cb6">
 
 * フォルダを開く
   * 先ほど作成したフォルダ「2024_メディア・調査実習入門２」をVS Codeで開く
