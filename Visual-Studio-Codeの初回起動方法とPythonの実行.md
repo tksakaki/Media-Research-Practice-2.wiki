@@ -35,6 +35,7 @@
 * 機能拡張の連携
   * VS Codeのウィンドウの左端の機能拡張をクリックする
 <img width="60" alt="image" src="https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/a916c172-732a-4280-a5c1-25141bfce07a">
+
   * VS Codeウインドウの左に、「LOCAL」と「WSL:Ubuntu」にインストールされている機能拡張が表示されるので、それらが同じものになっていることを確認する
   * 「WSL:Ubuntu」側の機能拡張が少ない場合、「雲」アイコンをクリックすると、、「LOCAL」と「WSL:Ubuntu」が連携される
 <img width="242" alt="image" src="https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/e83d4669-2c78-4aee-a9da-5c9db1f73cb6">
