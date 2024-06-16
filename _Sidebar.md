@@ -12,3 +12,5 @@
     1. [[Mac:MacOSにおけるPython環境構築のための準備]]
     2. [[Mac:pyenv Pythonの インストール]]
     3. [[Visual Studio Code のインストール]]
+
+* [[Visual Studio Codeの初回起動方法とPythonの実行]]
