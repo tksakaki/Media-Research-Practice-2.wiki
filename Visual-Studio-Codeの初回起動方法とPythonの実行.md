@@ -10,6 +10,7 @@
 * test.pyを作成・編集する
   * 画面の左上のフォルダ名にマウスオーバーすると、ファイル作成ボタンが表示される 
   * ファイル作成ボタンをクリックして、「test.py」を入力してエンターすると、VS Codeウィンドウの中心に、test.pyが開かれるので、そこにPythonプログラムを入力する
+
 ![image](https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/7f035b24-46f9-4987-b011-de3542ee6bf0)
 
 * VS Code上からtest.pyを実行する（画面右上の▶ボタンをクリックする）
@@ -34,12 +35,14 @@
   * Visual Studio Codeを起動する
   * VS Codeウィンドウの左下の青い部分をクリックした後、画面の上部で「WSLに接続する」をクリックする
     * 左下の青い部分に「WSL: Ubuntu」を表示されていれば不要
+
 <img width="358" alt="image" src="https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/e35bc309-7808-451c-b33e-6153b74c35da">
 
 * 機能拡張の連携
   * VS Codeのウィンドウの左端の機能拡張をクリックする 
   * VS Codeウインドウの左に、「LOCAL」と「WSL:Ubuntu」にインストールされている機能拡張が表示されるので、それらが同じものになっていることを確認する
   * 「WSL:Ubuntu」側の機能拡張が少ない場合、「雲」アイコンをクリックすると、、「LOCAL」と「WSL:Ubuntu」が連携される  
+
 ![image](https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/bd9e1378-8dbb-4e53-85bb-afc93acd5027)
 
 
@@ -49,6 +52,7 @@
   * test.pyを作成・編集する
     * 画面の左上のフォルダ名にマウスオーバーすると、ファイル作成ボタンが表示される 
     * ファイル作成ボタンをクリックして、「test.py」を入力してエンターすると、VS Codeウィンドウの中心に、test.pyが開かれるので、そこにPythonプログラムを入力する
+
 ![image](https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/7f035b24-46f9-4987-b011-de3542ee6bf0)
 
   * VS Code上からtest.pyを実行する（画面右上の▶ボタンをクリックする）
