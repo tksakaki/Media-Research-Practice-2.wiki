@@ -2,6 +2,7 @@
 ## STEP 1: pyenvのインストール
 * ターミナルを起動して下記のコマンドを実行する
 ```
+brew install xz
 brew install pyenv 
 ```
 * ターミナルで下記のコマンドを実行して，出力を確認する
