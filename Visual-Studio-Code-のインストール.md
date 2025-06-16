@@ -11,9 +11,8 @@
 https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/7591b4f6-df07-4332-b866-2c282cd8a353
 
 
-* VS Codeを起動する．最初の起動時に「表示言語を日本語に変更するには言語パックをインストールします」というメッセージが表示されるので「インストールして再起動」をクリックする
-
-https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/89d36f7d-723f-4f9d-b71f-fe26445c51af
+* VS Codeを起動する．
+* 最初に`Japanese Language Pack for Visual Studio Code` をインストールして再起動する→日本語化できます
 
 ## STEP 2: 機能拡張のインストール
 * 下記の機能拡張をインストールする
@@ -27,3 +26,12 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/89d36f7d-72
 
 https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/27d596bd-b3fb-4d90-92c2-c2602d54324c
 
+## STEP 3: WSLへの接続（Windowsのみ）
+* ステータスバーの左下をクリックして、「WSLへ接続」を選ぶ
+* ステータスバーの左下の表示が「WSL Ubuntu」になったことを確認する
+* 再度、下記の機能拡張をインストールする
+  * Python
+  * Jupyter Keymap
+  * Jupyter Notebook Renderers
+  * VSCode Icons
+  * Whitespace+
