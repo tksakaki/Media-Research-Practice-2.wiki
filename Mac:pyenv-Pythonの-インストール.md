@@ -1,9 +1,11 @@
 # MacOSでpyenv/Pythonをインストールする手順を説明する
 ## STEP 1: pyenvのインストール
-* ターミナルを起動して下記のコマンドを実行する
+* ターミナルを起動して下記のコマンドを実行する（1〜2時間がかかることもあります。）
 ```
 brew install xz
+brew install dlib cmake
 brew install pyenv 
+
 ```
 * ターミナルで下記のコマンドを実行して，出力を確認する
 ```
