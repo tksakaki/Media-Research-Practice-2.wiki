@@ -4,7 +4,7 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/30bfddf7-55
 
 ## 1. 最初の準備
 * 「書類」の下にプログラミング用の適当なフォルダを作成する
-  * 動画では「プログラミング」となっているが、講義では「2024_メディア・調査実習入門２」を利用する
+  * 動画では「プログラミング」となっているが、講義では「メディア・調査実習入門２」を利用する
 
 ## 2. Visual Studio Codeを起動して、Pythonを実行する
 * Visual Studio Codeを起動する
