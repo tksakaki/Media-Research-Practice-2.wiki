@@ -69,3 +69,10 @@ jupyter-lab --no-browser
 ```
 http://127.0.0.1:8888/lab?token=3913e4a47630b8d5075db58ba7f5651ec05b9bf4a3d4ebd4
 ```
+
+## STEP 4: 講義環境の準備
+* WSLで下記のコマンドを実行する
+```
+sudo apt install cmake
+pip install face_recognition
+```
