@@ -3,7 +3,6 @@
 * ターミナルを起動して下記のコマンドを実行する（1〜2時間がかかることもあります。）
 ```
 brew install xz
-brew install dlib cmake
 brew install pyenv 
 
 ```
@@ -56,4 +55,11 @@ pip install jupyterlab
 * ターミナルで下記のコマンドを実行し，ブラウザでjupyterlabが起動することを確認する
 ```
 jupyter-lab
+```
+
+## STEP 4: 講義環境の準備
+* ターミナルを起動して下記のコマンドを実行する
+```
+brew install dlib cmake
+pip install face_recognition
 ```
