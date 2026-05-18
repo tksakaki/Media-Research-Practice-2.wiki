@@ -6,7 +6,7 @@ sudo apt install pip
 ```
 * WSLで下記のコマンドを実行する
 ```
-pip install uv
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
 
