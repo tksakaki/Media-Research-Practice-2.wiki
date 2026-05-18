@@ -20,7 +20,6 @@ uv python pin 3.12
 * 下記のコマンドを実行する
 ```
 uv python pin
-3.12
 ```
 * 下記のように表示されたらインストール成功
 ```
@@ -29,7 +28,13 @@ uv python pin
 
 ## STEP 3: jupyterlabのインストール
 * WSLを起動して下記のコマンドを実行する
+
 ```
+mkdir Documents/sds_programming_a
+cd Documents/sds_programming_a
+uv init
+uv venv
+source .venv/bin/activate
 pip install jupyterlab
 ```
 
