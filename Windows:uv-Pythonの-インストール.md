@@ -13,24 +13,22 @@ pip install uv
 ## STEP 2: Pythonのインストール
 * WSLを起動して下記のコマンドを実行する
 ```
-pyenv install 3.12.10
+uv python install 3.12
+uv python pin 3.12
 ```
-* WSLで下記のコマンドを実行する
+
+* 下記のコマンドを実行する
 ```
-pyenv versions
+uv python pin
+3.12
 ```
 * 下記のように表示されたらインストール成功
 ```
-* system
-  3.12.10 (set by /Users/tksakaki/.python-version)
+3.12
 ```
 
 ## STEP 3: jupyterlabのインストール
 * WSLを起動して下記のコマンドを実行する
-```
-pyenv local 3.12.10
-```
-* WSLで下記のコマンドを実行する
 ```
 pip install jupyterlab
 ```
