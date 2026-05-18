@@ -40,7 +40,7 @@ cd Documents/sds_programming_a
 uv init
 uv venv
 source .venv/bin/activate
-uv add jupyterlab
+pip install jupyterlab
 ```
 
 * WSLで下記のコマンドを実行して、表示された内容のうち「http://127.0.0.1~~」をコピーする
