@@ -29,7 +29,7 @@ echo $SHELL
 ## STEP 2: Pythonのインストール
 * WSLを起動して下記のコマンドを実行する
 ```
-pyenv install 3.9.10
+pyenv install 3.12.10
 ```
 * WSLで下記のコマンドを実行する
 ```
@@ -38,13 +38,13 @@ pyenv versions
 * 下記のように表示されたらインストール成功
 ```
 * system
-  3.9.10 (set by /Users/tksakaki/.python-version)
+  3.12.10 (set by /Users/tksakaki/.python-version)
 ```
 
 ## STEP 3: jupyterlabのインストール
 * WSLを起動して下記のコマンドを実行する
 ```
-pyenv local 3.9.10
+pyenv local 3.12.10
 ```
 * WSLで下記のコマンドを実行する
 ```
