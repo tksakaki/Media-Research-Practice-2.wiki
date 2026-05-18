@@ -33,6 +33,10 @@ uv python pin
 ```
 mkdir Documents/sds_programming_a
 cd Documents/sds_programming_a
+```
+
+* WSLで下記のコマンドを実行する
+```
 uv init
 uv venv
 source .venv/bin/activate
