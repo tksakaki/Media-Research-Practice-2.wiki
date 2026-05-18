@@ -21,7 +21,9 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/4e214c9f-e5
 ## 2. Linuxのセットアップ その１
 * WSLが起動していない場合は、PowerShellでWSLを起動してください。
 * WSLが起動したら、下記のコマンドを入力してください
-  * sudo apt update
+  ```
+  sudo apt update
+  ```
 * 下記のメッセージが表示されるので、Linuxに設定したパスワードを入力してください
   ```
   [sudo] password for tksakaki※ : 
@@ -44,7 +46,9 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/9f45197f-44
 ## 3. Linuxのセットアップ その２
 * WSLが起動していない場合は、PowerShellでWSLを起動してください。
 * WSLに下記のコマンドを入力してください
-  * sudo apt install build-essential git
+  ```
+  sudo apt install build-essential git
+  ```
 * 下記のメッセージが表示されるので、Linuxに設定したパスワードを入力してください
   ```
   [sudo] password for tksakaki※ : 
@@ -71,7 +75,9 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/3967b46d-0f
 ## 4. Linuxのセットアップ その3
 * WSLが起動していない場合は、PowerShellでWSLを起動してください。
 * WSLに下記のコマンドを入力してください
-  * sudo apt install libffi-dev libssl-dev zlib1g-dev liblzma-dev libbz2-dev libreadline-dev libsqlite3-dev libopencv-dev tk-dev python-is-python3
+  ```
+  sudo apt install libffi-dev libssl-dev zlib1g-dev liblzma-dev libbz2-dev libreadline-dev libsqlite3-dev libopencv-dev tk-dev python-is-python3
+  ```
 * 下記のメッセージが表示されるので、Linuxに設定したパスワードを入力してください
   ```
   [sudo] password for tksakaki※ : 
