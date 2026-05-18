@@ -4,7 +4,7 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/30bfddf7-55
 
 ## 1. 最初の準備
 * 「書類」の下にプログラミング用の適当なフォルダを作成する
-  * 動画では「プログラミング」となっているが、講義では「メディア・調査実習入門２」を利用する
+  * 動画では「プログラミング」となっているが、講義では「SDS_プログラミング応用実習Ａ」を利用する
 
 ## 2. Visual Studio Codeを起動して、Pythonを実行する
 * Visual Studio Codeを起動する
@@ -36,7 +36,7 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/b9b3643f-90
 
 * デスクトップのショートカットを開く
   * 開いたフォルダの下に適当なフォルダを作成する
-    * 動画では「2024_メディア・調査実習入門２」になっている。講義でも同じ
+    * 動画では「SDS_プログラミング応用実習Ａ」になっている。講義でも同じ
 
 ## Visual Studio Codeを起動して、Pythonを実行する
 
@@ -45,7 +45,7 @@ https://github.com/tksakaki/Media-Research-Practice-2/assets/3794141/31168d3d-93
 * Visual Studio Codeの起動
   * PowerShellを起動する
   * WSLを起動する
-    * PowerShellで「ｗｓｌ」を入力する
+    * PowerShellで「wsl」を入力する
   * Visual Studio Codeを起動する
   * VS Codeウィンドウの左下の青い部分をクリックした後、画面の上部で「WSLに接続する」をクリックする
     * 左下の青い部分に「WSL: Ubuntu」を表示されていれば不要
